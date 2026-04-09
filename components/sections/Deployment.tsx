@@ -243,28 +243,7 @@ export const Deployment = ({ onNavigate, onTogglePause, isActive, isExiting, exi
               <div className="w-full h-px bg-white/20 relative z-0 my-4"></div>
 
               <div className="flex flex-col xl:flex-row gap-16 items-stretch relative z-10">
-                {/* Uncle Sam Poster Box */}
-                <div className="bg-white relative w-full xl:w-[280px] aspect-square overflow-hidden flex flex-col stagger-item border-r-[8px] border-b-[8px] border-white/10">
-                  {/* Text Area - Top Right */}
-                  <div className="absolute top-6 right-6 z-20">
-                    <h4 className="text-3xl lg:text-4xl font-black text-black leading-[0.8] text-right tracking-tighter uppercase italic">
-                      I WANT<br />
-                      <span className="text-5xl lg:text-6xl block mt-1">CLAUDE</span>
-                      YOU!
-                    </h4>
-                  </div>
-
-                  {/* Image Area - Bottom-aligned without padding */}
-                  <div className="absolute bottom-0 left-0 w-full h-[85%] z-10 flex items-end">
-                    <img
-                      src="/unclesam.svg"
-                      alt="Uncle Sam"
-                      className="w-full h-auto object-contain object-bottom"
-                    />
-                  </div>
-                </div>
-
-                {/* Lists Area - Vertical line removed */}
+                {/* Lists Area */}
                 <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-12">
                   <div className="flex flex-col gap-8">
                     <div className="bg-white text-black px-4 py-2 text-sm font-black uppercase tracking-widest inline-block w-fit">NEORDINARY HAS COLLABORATED WITH:</div>
