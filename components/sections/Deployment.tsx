@@ -242,7 +242,7 @@ export const Deployment = ({ onNavigate, onTogglePause, isActive, isExiting, exi
               {/* Thick Divider Bar - Now thin & centered */}
               <div className="w-full h-px bg-white/20 relative z-0 my-4"></div>
 
-              <div className="flex flex-col xl:flex-row gap-16 items-stretch relative z-10">
+              <div className="flex flex-col xl:flex-row gap-16 items-stretch relative z-10 pb-20">
                 {/* Lists Area */}
                 <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-12">
                   <div className="flex flex-col gap-8">
